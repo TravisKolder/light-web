@@ -2017,3 +2017,23 @@ Also still open from session 58: try replace/remove on a test document, and
 say whether old files should be archived rather than deleted.
 
 **Next:** waiting on Travis to approve new items.
+
+## 2026-11-29 — Session 60 (nightly): backlog complete, still awaiting approval
+
+**Built:** nothing. BACKLOG.md is fully checked off and no items have been
+added since session 58, so no new scope was started. **Files:**
+`BUILD_LOG.md` only. **Size:** this entry.
+
+**For Travis:** the session 58 proposals still stand (add any you approve to
+BACKLOG.md and the next run picks up the first):
+- **28a. Storage tidy-up check** — read-only `check:storage-orphans` script.
+- **28b. Pilot readiness checklist** — `docs/pilot-checklist.md` for entering
+  the first real project (paper section 7).
+- **28c. Independent reviewer access (design note first)** — read-only role
+  that sees private ledger and documents but edits nothing.
+
+Also still open: try replace/remove on a test document, and say whether old
+files should be archived rather than deleted. If you'd rather the nightly
+pause until new items are approved, you can disable the scheduled task.
+
+**Next:** waiting on Travis to approve new items.
