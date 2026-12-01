@@ -2037,3 +2037,16 @@ files should be archived rather than deleted. If you'd rather the nightly
 pause until new items are approved, you can disable the scheduled task.
 
 **Next:** waiting on Travis to approve new items.
+
+## 2026-11-30 — Session 61 (nightly): backlog complete, still awaiting approval
+
+**Built:** nothing. BACKLOG.md is still fully checked off and no items have
+been added since session 58, so no new scope was started. **Files:**
+`BUILD_LOG.md` only. **Size:** this entry.
+
+**For Travis:** approve any of the session 58 proposals (28a storage tidy-up
+check, 28b pilot readiness checklist, 28c independent reviewer access design
+note) by adding them to BACKLOG.md, or disable the scheduled task to pause
+the nightly until there's new work.
+
+**Next:** waiting on Travis to approve new items.
